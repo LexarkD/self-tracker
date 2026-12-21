@@ -4,6 +4,7 @@ import { SafeAreaView } from 'react-native-safe-area-context';
 import useMarkList from '../hooks/useMarkList.ts';
 import { theme } from '../constants/theme.ts';
 import { AppText } from '../components/AppText.tsx';
+import { JestView } from '../MyJest/MyJestView.tsx';
 
 export const Settings: React.FC = () => {
   const { onAddMockData, onClearMarkList } = useMarkList();
@@ -60,6 +61,9 @@ export const Settings: React.FC = () => {
             <AppText variant="body">Add mock data</AppText>
           </Pressable>
         </View>
+      </View>
+      <View>
+        <JestView />
       </View>
     </SafeAreaView>
   );
