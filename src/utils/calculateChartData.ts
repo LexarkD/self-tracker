@@ -37,7 +37,8 @@ export const calculateChartData: СalculateDataType = (marks, keyMark) => {
   const calculateMarkPercent = (count = 0) => {
     const totalMarkValues = extractedMarkValues.length;
     if (totalMarkValues === 0) return 0;
-    return Math.round((count * 100) / totalMarkValues);
+    const percent = (count * 100) / totalMarkValues;
+    return percent;
   };
 
   // NOTE: Динамически собирает объект для статистики, взависимости от того, какая опция выбрана
@@ -57,7 +58,18 @@ export const calculateChartData: СalculateDataType = (marks, keyMark) => {
   return chartData;
 };
 
-// NOTE: Пример ожидаемой структуры объекта chartData:
+// получает аргументы
+// marks
+// [{
+//   moodMark: "great" | "happy" | "neutral" | "sad" | "awful";
+//   sleepMark: "cheerful" | "norm" | "sleepy"
+//   timestamp: цифра Date.now()
+// }];
+
+// keyMark
+// 'moodMark' | 'sleepMark'
+
+// Возвращает объект вида
 //   const chartData = [
 //   {
 //     "value": 1,
