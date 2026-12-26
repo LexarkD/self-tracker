@@ -6,7 +6,7 @@ const COLOR_CONFIG_EMOJI = {
   sad: 'rgb(245, 156, 47)',
   awful: 'rgb(240, 105, 1)',
 
-  cheerful: 'rgb(43, 147, 251)',
+  fresh: 'rgb(43, 147, 251)',
   norm: 'rgb(42, 114, 231)',
   sleepy: 'rgb(76, 68, 192)',
 };
