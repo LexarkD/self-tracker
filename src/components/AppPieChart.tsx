@@ -37,7 +37,7 @@ export const AppPieChart: React.FC<AppPieChartProps> = ({ markOption }) => {
           <View style={styles.legendItem} key={item.description}>
             <View style={[styles.legendDot, { backgroundColor: item.color }]} />
             <AppText variant="h2">
-              {item.description}: {item.percent}%
+              {item.description}: {item.percent.toFixed(1)}%
             </AppText>
           </View>
         ))}
@@ -158,8 +158,8 @@ const styles = StyleSheet.create({
     flexBasis: '46%',
   },
   legendDot: {
-    height: 16,
-    width: 16,
+    height: 8,
+    width: 8,
     borderRadius: 8,
   },
 });

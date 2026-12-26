@@ -8,7 +8,7 @@ import {
   AwfulMoodEmoji,
 } from './MoodEmoji.tsx';
 import {
-  CheerfulSleepEmoji,
+  FreshSleepEmoji,
   NormSleepEmoji,
   SleepySleepEmoji,
 } from './SleepEmoji.tsx';
@@ -42,8 +42,8 @@ export const AppEmoji: React.FC<AppMoodEmojiProps> = ({
     case 'awful': {
       return <AwfulMoodEmoji style={style} size={size} />;
     }
-    case 'cheerful': {
-      return <CheerfulSleepEmoji style={style} size={size} />;
+    case 'fresh': {
+      return <FreshSleepEmoji style={style} size={size} />;
     }
     case 'norm': {
       return <NormSleepEmoji style={style} size={size} />;

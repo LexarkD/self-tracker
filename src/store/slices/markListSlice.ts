@@ -4,7 +4,7 @@ import type { RootState } from '../store.ts';
 // NOTE: MARK_OPTIONS является единой входной точкой для вариантов настроения и сна.
 export const MARK_OPTIONS = {
   moodMark: ['great', 'happy', 'neutral', 'sad', 'awful'],
-  sleepMark: ['cheerful', 'norm', 'sleepy'],
+  sleepMark: ['fresh', 'norm', 'sleepy'],
 } as const;
 
 // NOTE: получаю union-типы
