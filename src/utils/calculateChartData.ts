@@ -15,16 +15,16 @@ export type ChartItem = {
 
 type ValidKeyType = 'moodMark' | 'sleepMark';
 
-type СalculateDataType = (
+type CalculateDataType = (
   marks: MarkEntryWithTimestamp[],
   keyMark: ValidKeyType,
 ) => ChartItem[];
 
-export const calculateChartData: СalculateDataType = (marks, keyMark) => {
+export const calculateChartData: CalculateDataType = (marks, keyMark) => {
   // NOTE: Отделяет нужные отметки, взависимости от выбранного ключа KeyOption
   const extractedMarkValues = marks.map(mark => mark[keyMark]);
 
-  // NOTE: Считает количество отметок для выбранной опции
+  // NOTE: Считает общее количество отметок для выбранной опции
   const countMarks = extractedMarkValues.reduce<Record<string, number>>(
     (acc, mark) => {
       acc[mark] = (acc[mark] || 0) + 1;
@@ -33,7 +33,7 @@ export const calculateChartData: СalculateDataType = (marks, keyMark) => {
     {},
   );
 
-  //  NOTE: Функция считает процент выбранных отметок от общего количества
+  //  NOTE: Функция считает процент определенных отметок от общего количества
   const calculateMarkPercent = (count = 0) => {
     const totalMarkValues = extractedMarkValues.length;
     if (totalMarkValues === 0) return 0;
@@ -57,48 +57,3 @@ export const calculateChartData: СalculateDataType = (marks, keyMark) => {
 
   return chartData;
 };
-
-// получает аргументы
-// marks
-// [{
-//   moodMark: "great" | "happy" | "neutral" | "sad" | "awful";
-//   sleepMark: "cheerful" | "norm" | "sleepy"
-//   timestamp: цифра Date.now()
-// }];
-
-// keyMark
-// 'moodMark' | 'sleepMark'
-
-// Возвращает объект вида
-//   const chartData = [
-//   {
-//     "value": 1,
-//     "color": "rgb(96, 178, 85)",
-//     "description": "great",
-//     "percent": 9
-//   },
-//   {
-//     "value": 1,
-//     "color": "rgba(178,214,28,1)",
-//     "description": "happy",
-//     "percent": 9
-//   },
-//   {
-//     "value": 6,
-//     "color": "rgba(239,221,7,1)",
-//     "description": "neutral",
-//     "percent": 55
-//   },
-//   {
-//     "value": 3,
-//     "color": "rgb(245, 156, 47)",
-//     "description": "sad",
-//     "percent": 27
-//   },
-//   {
-//     "value": 0,
-//     "color": "rgb(240, 105, 1)",
-//     "description": "awful",
-//     "percent": 0
-//   }
-// ]

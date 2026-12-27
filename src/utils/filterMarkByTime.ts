@@ -21,7 +21,6 @@ export const filterMarkByTime: FilterMarkTime = (
   // NOTE Сегодняшний день уже входит в период, поэтому отнимаем на один день меньше
   const correctionCoefficient = 1;
   const timePeriod = DAYS_IN_PERIOD[selectedFilterOptions];
-  // console.log(`nowDate.getDate: ${nowDate.getDate()}`);
   startDate.setDate(nowDate.getDate() - (timePeriod - correctionCoefficient));
   startDate.setHours(0, 0, 0, 0);
   const endDate = new Date(nowDate);

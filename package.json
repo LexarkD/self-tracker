@@ -10,6 +10,8 @@
     "lint": "eslint .",
     "start": "react-native start",
     "start-clean": "watchman watch-del-all && react-native start --reset-cache",
+    "android-clean": "rm -rf android/app/.cxx android/app/build android/build",
+    "pods": "cd ios && bundle exec pod install",
     "test": "jest",
     "typecheck": "tsc --noEmit"
   },

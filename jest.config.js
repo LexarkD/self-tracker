@@ -6,6 +6,10 @@
 /** @type {import('jest').Config} */
 const config = {
   preset: 'react-native',
+  // NOTE: пакеты из списка Babel преобразует, остальные в node_modules пропускает
+  transformIgnorePatterns: [
+    'node_modules/(?!((jest-)?react-native|@react-native(-community)?|@reduxjs/toolkit|immer|redux|redux-thunk|reselect)/)',
+  ],
   // All imported modules in your tests should be mocked automatically
   // automock: false,
 
