@@ -11,7 +11,7 @@
     "ios": "react-native run-ios",
     "ios-se": "react-native run-ios --simulator='iPhone SE (3rd generation)'",
     "ios-pro": "react-native run-ios --simulator='iPhone 16 Pro'",
-    "ios-clean": "rm -rf ~/Library/Developer/Xcode/DerivedData/SelfTracker-*",
+    "ios-clean": "rm -rf ios/build ~/Library/Developer/Xcode/DerivedData/SelfTracker-*",
     "lint": "eslint .",
     "typecheck": "tsc --noEmit",
     "test": "jest"
