@@ -1,10 +1,10 @@
-import { calculateChartData } from './calculateChartData';
+import { calculateChartData } from '../calculateChartData.ts';
 import type {
   MarkEntryWithTimestamp,
   MoodType,
   SleepType,
-} from '../store/slices/markListSlice';
-import { theme } from '../constants/theme';
+} from '../../store/slices/markListSlice.ts';
+import { theme } from '../../constants/theme.ts';
 
 const colors = theme.COLOR_CONFIG_EMOJI;
 

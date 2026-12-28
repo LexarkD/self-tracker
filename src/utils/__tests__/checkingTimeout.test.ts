@@ -1,4 +1,4 @@
-import { checkingTimeout } from './checkingTimeout';
+import { checkingTimeout } from '../checkingTimeout.ts';
 
 describe('checkingTimeout', () => {
   test('возвращает true, если новая запись сделана на следующий день', () => {

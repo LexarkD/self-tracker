@@ -1,5 +1,5 @@
-import { filterMarkByTime } from './filterMarkByTime';
-import type { MarkEntryWithTimestamp } from '../store/slices/markListSlice';
+import { filterMarkByTime } from '../filterMarkByTime.ts';
+import type { MarkEntryWithTimestamp } from '../../store/slices/markListSlice.ts';
 
 const createMark = (date: string): MarkEntryWithTimestamp => ({
   moodMark: 'happy',
