@@ -4,7 +4,7 @@
 
 Настройка окружения для разработки и запуска проекта: https://reactnative.dev/docs/set-up-your-environment
 
-Требуется Node.js >= 20.19.4. Сервер и ключи API не нужны: все данные хранятся на устройстве.
+Требуется Node.js >= 20.19.4.
 
 # Как начать
 
@@ -174,7 +174,7 @@ Prettier
 
 [UI декомпозиция](./src/components/FocusableEmojiButton.tsx)
 
-Unit-тесты утилит:
+Тестирование:
 
 [Unit-тесты утилит](./src/utils/__tests__)
 
