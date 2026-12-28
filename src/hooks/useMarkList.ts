@@ -36,7 +36,7 @@ const useMarkList = () => {
     dispatch(clearMarkList());
   }, [dispatch]);
 
-  // NOTE: добавляет историю за 10 последниъх дней с случайными отметками.
+  // NOTE: добавляет историю с случайными отметками.
   const onAddMockData = useCallback(() => {
     const mockDataArray = generateMockData();
     dispatch(addMockData(mockDataArray));
